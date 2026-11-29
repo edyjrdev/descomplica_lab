@@ -46,7 +46,7 @@
 | [x] | **Big Data Analytics** | `ANADAD`, `BIGDATA` | - | 14/11/2026 |
 | [x] | **Ferramentas para Big Data** | `ANADAD`, `BIGDATA` | - | 01/11/2026 |
 | [ ] | **Data Integration, Ingestion & Quality** | `ANADAD`, `BIGDATA` | - | ___/___/___ |
-| [ ] | **Coleta e Tratamento de Dados** | `ANADAD`, `DATASCI` | - | ___/___/___ |
+| [x] | **Coleta e Tratamento de Dados** | `ANADAD`, `DATASCI` | - | 29/11/2026|
 | [ ] | **Statistics Library in Python** | `ANADAD`, `DATASCI` | - | ___/___/___ |
 | [ ] | **Machine Learning** | `BIGDATA`, `DATASCI` | - | ___/___/___ |
 | [ ] | **Deep Learning** | `BIGDATA`, `DATASCI` | - | ___/___/___ |
