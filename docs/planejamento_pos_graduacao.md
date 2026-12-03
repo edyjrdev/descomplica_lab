@@ -19,10 +19,10 @@ A análise identificou um alto índice de reaproveitamento de disciplinas:
 
 | Trimestre | Cursos a Concluir | Disciplinas Já Aproveitadas | Novas Disciplinas Regulares | Matérias Bônus Novas | Total de Avaliações ao Final | Status de Conclusão |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **1º Tri** | ANADAD, BIGDATA, DATASCI, CLOUD | 0 | 36 | 7 | 12 (3 x 4 cursos) | Conclusão dos 4 primeiros cursos |
-| **2º Tri** | ENGSOFT, LGPD, DEVWEB, APPS | **11** | 31 | 1 | 12 (3 x 4 cursos) | Conclusão de mais 4 cursos |
-| **3º Tri** | WEB3, SEGINFO, IAMARK, APPEDU | **18** | 32 | 0 | 12 (3 x 4 cursos) | Conclusão dos 4 cursos finais |
-| **TOTAL** | **12 Cursos** | **29 créditos poupados** | **99** | **8** | **36** | **100% dos 12 cursos concluídos** |
+|**1º Tri**| ANADAD, BIGDATA, DATASCI, CLOUD | 0 | 36 | 7 | 12 (3 x 4 cursos) | Conclusão dos 4 primeiros cursos |
+|**2º Tri**| ENGSOFT, LGPD, DEVWEB, APPS |**11**| 31 | 1 | 12 (3 x 4 cursos) | Conclusão de mais 4 cursos |
+|**3º Tri**| WEB3, SEGINFO, IAMARK, APPEDU |**18**| 32 | 0 | 12 (3 x 4 cursos) | Conclusão dos 4 cursos finais |
+|**TOTAL**|**12 Cursos**|**29 créditos poupados**|**99**|**8**|**36**|**100% dos 12 cursos concluídos**|
 
 ---
 
