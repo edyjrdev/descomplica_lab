@@ -111,12 +111,28 @@
 ### 🎯 Fase 5: Sprint de Avaliações Finais - 1º Trimestre
 > *Realizar ao final do trimestre, após concluir todas as disciplinas acima.*
 
-| Curso | Avaliação Objetiva | Estudo de Caso | Pitch | Status Conclusão | Data Conclusão |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-|**ANADAD** (Análise de Dados) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**BIGDATA** (Big Data) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**DATASCI** (Data Science) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**CLOUD** (Cloud Computing) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
+| Avaliação Objetiva | Data Conclusão |
+| :--- | :---: | 
+|[x]**ANADAD** (Análise Dados)|29/11/2026| 
+|[ ]**BIGDATA** (Big Data)|  /  /  | 
+|[ ]**DATASCI** (Data Science)|  /  /  | 
+|[ ]**CLOUD** (Cloud Computing)|  /  /  | 
+
+| Estudo de Caso | Data Conclusão |
+| :--- | :---: | 
+|[ ]**ANADAD** (Análise Dados)|   /  /  | 
+|[ ]**BIGDATA** (Big Data)|  /  /  | 
+|[ ]**DATASCI** (Data Science)|  /  /  | 
+|[ ]**CLOUD** (Cloud Computing)|  /  /  | 
+
+| Pitch | Data Conclusão |
+| :--- | :---: | 
+|[ ]**ANADAD** (Análise Dados)|   /  /  | 
+|[ ]**BIGDATA** (Big Data)|  /  /  | 
+|[ ]**DATASCI** (Data Science)|  /  /  | 
+|[ ]**CLOUD** (Cloud Computing)|  /  /  | 
+
+
 
 ---
 
@@ -194,12 +210,27 @@
 |[ ]|**Desenvolvimento em plataformas híbridas: React Native** *(Módulo 3)*| `APPS` | - |  /  /  | 
 
 ### 🎯 Fase 3: Sprint de Avaliações Finais - 2º Trimestre
-| Curso | Avaliação Objetiva | Estudo de Caso | Pitch | Status Conclusão | Data Conclusão |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-|**ENGSOFT** (Engenharia de Software) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**LGPD** (Privacidade e Dados) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**DEVWEB** (Full Stack) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**APPS** (Apps Multiplataforma) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
+| Avaliação Objetiva | Data Conclusão |
+| :--- | :---: |
+|[ ] **ENGSOFT** (Engenharia de Software)|  /  /  | 
+|[ ] **LGPD** (Privacidade e Dados)|  /  /  | 
+|[ ] **DEVWEB** (Full Stack)|  /  /  | 
+|[ ] **APPS** (Apps Multiplataforma)|  /  /  | 
+
+| Estudo de Caso | Data Conclusão |
+| :--- | :---: |
+|[ ] **ENGSOFT** (Engenharia de Software)|  /  /  | 
+|[ ] **LGPD** (Privacidade e Dados)|  /  /  | 
+|[ ] **DEVWEB** (Full Stack)|  /  /  | 
+|[ ] **APPS** (Apps Multiplataforma)|  /  /  | 
+
+| Pitch | Data Conclusão |
+| :--- | :---: |
+|[ ] **ENGSOFT** (Engenharia de Software)|  /  /  | 
+|[ ] **LGPD** (Privacidade e Dados)|  /  /  | 
+|[ ] **DEVWEB** (Full Stack)|  /  /  | 
+|[ ] **APPS** (Apps Multiplataforma)|  /  /  | 
+
 
 ---
 
@@ -264,12 +295,27 @@
 |[ ]|**Recursos Audiovisuais Utilizados na Educação** *(Módulo 3)*| `APPEDU` | - |  /  /  | 
 
 ### 🎯 Fase 2: Sprint de Avaliações Finais - 3º Trimestre
-| Curso | Avaliação Objetiva | Estudo de Caso | Pitch | Status Conclusão | Data Conclusão |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-|**WEB3** (Web 3.0) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**SEGINFO** (Segurança da Informação) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**IAMARK** (IA em Growth Marketing) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
-|**APPEDU** (Tecnologias na Educação) |[ ]|[ ]|[ ]| [ ] Concluído |  /  /  | 
+| Avaliação Objetiva | Data Conclusão |
+| :--- | :---: |
+|[ ] **WEB3** (Web 3.0) |  /  /  | 
+|[ ] **SEGINFO** (Segurança da Informação) |  /  /  | 
+|[ ] **IAMARK** (IA em Growth Marketing) |  /  /  | 
+|[ ] **APPEDU** (Tecnologias na Educação) |  /  /  | 
+
+| Estudo de Caso | Data Conclusão |
+| :--- | :---: |
+|[ ] **WEB3** (Web 3.0) |  /  /  | 
+|[ ] **SEGINFO** (Segurança da Informação) |  /  /  | 
+|[ ] **IAMARK** (IA em Growth Marketing) |  /  /  | 
+|[ ] **APPEDU** (Tecnologias na Educação) |  /  /  | 
+
+| Pitch | Data Conclusão |
+| :--- | :---: |
+|[ ] **WEB3** (Web 3.0) |  /  /  | 
+|[ ] **SEGINFO** (Segurança da Informação) |  /  /  | 
+|[ ] **IAMARK** (IA em Growth Marketing) |  /  /  | 
+|[ ] **APPEDU** (Tecnologias na Educação) |  /  /  | 
+
 
 ---
 
