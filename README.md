@@ -17,13 +17,13 @@
 
 ### 23/04/2027 - 2º Trimestre
 - [ ] **[5º] ENGSOFT** - Pós-graduação em Engenharia de Software
-- [ ] **[6º] LGPD** - Pós-graduação em Privacidade e Proteção de Dados Pessoais
-- [ ] **[7º] DEVWEB** - Pós-Graduação em Desenvolvimento Full Stack
-- [ ] **[8º] APPS** - Pós-graduação em Projetos de Aplicativos Móveis Multiplataforma
+- [ ] **[6º] DEVWEB** - Pós-Graduação em Desenvolvimento Full Stack
+- [ ] **[7º] APPS** - Pós-graduação em Projetos de Aplicativos Móveis Multiplataforma
+- [ ] **[8º] LGPD** - Pós-graduação em Privacidade e Proteção de Dados Pessoais
 
 ### 22/07/2027 - 3º Trimestre
-- [ ] **[9º] WEB3** - MBA em Web 3.0
-- [ ] **[10º] SEGINFO** - MBA em Segurança da Informação
+- [ ] **[9º] SEGINFO** - MBA em Segurança da Informação
+- [ ] **[10º] WEB3** - MBA em Web 3.0
 - [ ] **[11º] IAMARK** - Pós-graduação em Inteligência Artificial Aplicada a Growth Marketing
 - [ ] **[12º] APPEDU** - Pós-graduação em Tecnologias Aplicadas a Educação
 
